@@ -1,16 +1,33 @@
-# React + Vite
+# 🍔 Sublimus - Cardápio Digital (Versão React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Esta é a evolução do projeto **Sublimus**. Após desenvolver a Landing Page institucional estática, recriei o projeto do zero utilizando **React** para focar no desenvolvimento de lógica de negócios real, componentização, persistência de dados e gerenciamento de estados.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tecnologias Utilizadas
 
-## React Compiler
+- **React** (Vite)
+- **HTML5 & CSS3** (Estilização responsiva)
+- **FontAwesome** (Ícones da interface)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ⚙️ Funcionalidades e Aprendizados Práticos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Persistência de Dados (`localStorage`):** O carrinho de compras é salvo automaticamente no navegador do usuário, garantindo que as informações não sejam perdidas caso a página seja atualizada.
+* **Componentização:** Divisão estruturada da interface em componentes isolados e reutilizáveis (como `CardProduto`, `CarrinhoDrawer`, `HeaderMobile`, `GavetaMenu` e `BannerDesktop`).
+* **Comunicação via Props:** Fluxo de dados eficiente enviando estados e funções manipuladoras para os componentes filhos.
+* **Manipulação de Estados (`useState` & `useEffect`):** Uso do `useState` para controle do carrinho e das abas laterais, e `useEffect` para sincronização com o banco local do navegador.
+* **Manipulação de Arrays no JS:** Uso avançado de métodos modernos como:
+  - `map` para renderizar a lista de produtos e atualizar quantidades.
+  - `find` para verificar a existência de itens no carrinho.
+  - `filter` para remover itens dinamicamente.
+  - `reduce` para calcular em tempo real o valor total do carrinho e a quantidade total de itens.
+
+---
+
+## 🛠️ Como rodar o projeto localmente
+
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/lobato1980/sublimus-react.git](https://github.com/lobato1980/sublimus-react.git)
